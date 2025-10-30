@@ -9,7 +9,7 @@ pipeline {
         stage('Build') {
             steps {
                echo '🔐 Cloning private GitHub repository...'
-               git branch: 'master',
+               git branch: 'main',
                url:  'https://github.com/sawan848/student-api-flask.git',
                credentialsId: 'student-api'
                 echo '✅ Repository successfully cloned and workspace is ready for the next stage!'
