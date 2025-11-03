@@ -2,7 +2,7 @@ pipeline {
     agent any
     triggers {
         // Execute pipeline every 7 days
-         con('H H */7 * *')
+         cron('H H */7 * *')
          
     }
     stages {
